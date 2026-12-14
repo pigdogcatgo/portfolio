@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Daniel Dimitrov’s study of serve-direction prediction in professional men’s tennis.">
+  <meta name="color-scheme" content="light dark">
+  <title>Predicting the next tennis serve | Daniel Dimitrov</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="theme.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="./"><span class="monogram" aria-hidden="true">D.</span><span>Daniel Dimitrov</span></a>
+      <nav aria-label="Main navigation">
+        <a href="./#projects">Projects</a>
+        <a href="./#about">About</a>
+        <button class="theme-toggle" type="button" aria-label="Dark appearance" aria-pressed="false" hidden><span aria-hidden="true"></span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell" id="main" tabindex="-1">
+    <article class="case-study">
+      <header class="case-heading">
+        <h1>Predicting the Next Serve</h1>
+        <p class="lede">I trained models to predict whether a professional tennis player’s next serve would go wide, into the body, or down the T.</p>
+      </header>
+
+      <img class="case-photo" src="assets/tennis-serve.png" alt="Tennis player tossing the ball to serve on a blue court" width="597" height="335">
+
+      <div class="article-copy">
+        <h2>The data and approach</h2>
+        <p>I used 718,781 labeled serves from 3,335 charted men’s matches from January 2020 through May 2026. I reserved 501 matches for final testing and used three-fold cross-validation on the remaining matches. <a href="https://github.com/JeffSackmann/tennis_MatchChartingProject">Match Charting Project data</a></p>
+        <p>I manually built a gradient boosted decision tree and a neural network, inputting context including but not limited to court surface, player handedness, and the player's serve directions earlier in the match.</p>
+
+        <h2>Results</h2>
+        <table class="results">
+          <caption>Model performance on 501 held-out matches</caption>
+          <thead><tr><th scope="col">Model</th><th scope="col">Accuracy</th><th scope="col">Log loss</th><th scope="col">Body recall</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Frequency baseline</th><td>46.00%</td><td>0.96731</td><td>0.00%</td></tr>
+            <tr><th scope="row">Neural network</th><td>49.99%</td><td>0.93250</td><td>31.75%</td></tr>
+            <tr class="best"><th scope="row">CatBoost</th><td>50.50%</td><td>0.92940</td><td>32.17%</td></tr>
+          </tbody>
+        </table>
+        <p>CatBoost had the highest accuracy, 4.50 percentage points above the baseline. It correctly identified 32.17% of actual body serves.</p>
+
+        <h2>What I’d test next</h2>
+        <p>I’d like to test whether more serve history improves predictions later in a match and whether tracking each court side separately helps. The findings here apply to charted men's matches.</p>
+      </div>
+      <p class="case-return"><a href="./#projects">All projects</a></p>
+    </article>
+  </main>
+
+  <footer class="shell site-footer"><span>Daniel Dimitrov</span><a href="#top">Back to top</a></footer>
+</body>
+</html>

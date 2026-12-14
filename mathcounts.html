@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A timed MATHCOUNTS practice and assessment platform built by Daniel Dimitrov.">
+  <meta name="color-scheme" content="light dark">
+  <title>MATHCOUNTS assessment platform | Daniel Dimitrov</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="theme.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="./"><span class="monogram" aria-hidden="true">D.</span><span>Daniel Dimitrov</span></a>
+      <nav aria-label="Main navigation">
+        <a href="./#projects">Projects</a>
+        <a href="./#about">About</a>
+        <button class="theme-toggle" type="button" aria-label="Dark appearance" aria-pressed="false" hidden><span aria-hidden="true"></span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell" id="main" tabindex="-1">
+    <article class="case-study">
+      <header class="case-heading">
+        <p class="category">Education software</p>
+        <h1>MATHCOUNTS assessment platform</h1>
+        <p class="lede">I built a web app that helps teachers run timed math practice, grade submissions, and see which problems students find difficult.</p>
+        <p><a href="https://mathcounts-test-platform.onrender.com/">Visit the website</a></p>
+      </header>
+
+      <div class="article-copy">
+        <h2>A comprehesive problem bank</h2>
+        <p>I added past MATHCOUNTS problems so teachers can easily assign realistic tests to their students.</p>
+
+        <h2>Estimating problem difficulty</h2>
+        <p>An Elo-based system updates ratings for both the student and the problem after a submission. As attempts accumulate, each result makes a smaller change to the ratings. The estimates are a heuristic and still need validation.</p>
+
+        <h2>Classroom pilot (to be continued)</h2>
+        <p>One teacher and 20 students took part in the initial pilot. The interface uses React, the API uses Node.js and Express, and PostgreSQL stores assignments, attempts, and rating history.</p>
+        <p><a href="https://github.com/pigdogcatgo/test-platform">View the source code on GitHub</a></p>
+      </div>
+      <p class="case-return"><a href="./#projects">All projects</a></p>
+    </article>
+  </main>
+
+  <footer class="shell site-footer"><span>Daniel Dimitrov</span><a href="#top">Back to top</a></footer>
+</body>
+</html>

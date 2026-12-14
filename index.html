@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Daniel Dimitrov’s work in applied mathematics, machine learning, and math education.">
+  <meta name="color-scheme" content="light dark">
+  <title>Daniel Dimitrov</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/tennis-court.webp" as="image">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="court-intro.css">
+  <link rel="stylesheet" href="profile.css">
+  <script src="court-intro.js"></script>
+  <script src="theme.js"></script>
+  <script src="profile.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <section class="court-intro" aria-label="Tennis intro">
+    <div class="court-stage">
+      <div class="court-frame" aria-hidden="true">
+        <img class="court-surface" src="assets/tennis-court.webp" alt="" width="1440" height="960">
+        <img class="court-wordmark" src="assets/solinco-wordmark.svg" alt="">
+        <img class="court-wordmark court-wordmark-bottom" src="assets/solinco-wordmark.svg" alt="">
+        <canvas width="1440" height="960"></canvas>
+      </div>
+      <div class="court-vignette" aria-hidden="true"></div>
+      <div class="court-controls">
+        <a class="court-skip" href="#profile">Skip intro</a>
+        <div class="court-prompt">
+          <p>Scroll to follow the shot</p>
+          <div class="court-progress" aria-hidden="true"><span></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="profile" id="profile" tabindex="-1">
+    <div class="profile-scene" aria-hidden="true">
+      <div class="profile-landscape"></div>
+    </div>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="wordmark" href="./" aria-current="page"><span class="monogram" aria-hidden="true">D.</span><span>Daniel Dimitrov</span></a>
+        <nav aria-label="Main navigation">
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#awards">Awards</a>
+          <a href="#about">About</a>
+          <button class="theme-toggle" type="button" aria-label="Dark appearance" aria-pressed="false" hidden><span aria-hidden="true"></span></button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="shell" id="main" tabindex="-1">
+      <section class="intro" aria-labelledby="intro-title" data-reveal>
+        <h1 id="intro-title">Daniel Dimitrov<span class="accent">.</span></h1>
+        <p>I’m interested in how math helps us make predictions and how we teach people to reason. I use machine learning to study patterns, build tools for math practice, and teach elementary and middle schoolers the basics of proof writing.</p>
+        <p class="landscape-caption">Botev Peak, Bulgaria</p>
+      </section>
+
+      <section class="profile-panel" id="projects" aria-labelledby="projects-title" data-reveal>
+        <div class="section-heading"><h2 id="projects-title">Projects</h2></div>
+        <div class="project-list">
+          <article>
+            <a class="project-row" href="tennis.html" aria-labelledby="tennis-title">
+              <p class="category">Machine Learning in Tennis</p>
+              <div><h3 id="tennis-title">Predicting the next tennis serve</h3><p>Can the match state and a player’s earlier serves tell us where the next one will go?</p></div>
+            </a>
+          </article>
+          <article>
+            <a class="project-row" href="mathcounts.html" aria-labelledby="mathcounts-title">
+              <p class="category">Helping MATHCOUNTS Coaches</p>
+              <div><h3 id="mathcounts-title">MATHCOUNTS assessment platform</h3><p>Timed practice, automatic grading, and problem difficulty estimates for math teams to move faster.</p></div>
+            </a>
+          </article>
+          <article class="project-row">
+            <p class="category">iOS development</p>
+            <div><h3>Tennis live-score app</h3><p>A Swift app that syncs tennis scores across devices so juniors' parents can keep each other posted.</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="profile-panel" id="experience" aria-labelledby="experience-title" data-reveal>
+        <div class="section-heading"><h2 id="experience-title">Work experience</h2></div>
+        <ol class="experience-timeline">
+          <li>
+            <p class="experience-dates"><time datetime="2026-09">2026</time>-present</p>
+            <div>
+              <h3>Co-founder and curriculum director</h3>
+              <p class="experience-organization"><a href="proofs.html">Proofs 4 All</a></p>
+              <p>I lead the Communication of Mathematical Reasoning curriculum and teach proof writing. By November 2026, our two initiative had reached about 150 students across 9 different states and Canada.</p>
+            </div>
+          </li>
+          <li>
+            <p class="experience-dates"><time datetime="2025">2025</time>–present</p>
+            <div>
+              <h3>Instructor</h3>
+              <p class="experience-organization">LIVE by Po-Shen Loh</p>
+              <p>Teaching online math classes under professor Po-Shen Loh with a theatric spin. .</p>
+            </div>
+          </li>
+          <li>
+            <p class="experience-dates"><time datetime="2024">2024</time>–<time datetime="2026">2026</time></p>
+            <div>
+              <h3>Assistant MATHCOUNTS coach</h3>
+              <p class="experience-organization">Metrolina Regional Scholars Academy</p>
+              <p>I coached about 30 students each season and wrote targeted practice curriculum. The team had 4 state qualifiers before I joined, 12 in my first season, and 6 in my second.</p>
+            </div>
+          </li>
+          <li>
+            <p class="experience-dates"><time datetime="2024">2024</time>–<time datetime="2026">2024</time></p>
+            <div>
+              <h3>Creator of Number Train</h3>
+              <p class="experience-organization">MATHCOUNTS YouTube channel</p>
+              <p>I wrote a 40-page study guide distributed to coaches across North Carolina and made 46 YouTube Shorts. By May 2024, the channel had about 10,000 total views and 50 subscribers.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="profile-panel" id="awards" aria-labelledby="awards-title" data-reveal>
+        <div class="section-heading"><h2 id="awards-title">Awards &amp; recognition</h2></div>
+        <ul class="awards-list" role="list">
+          <li><h3>AIME qualifier</h3><p><time datetime="2024">2024</time>, <time datetime="2025">2025</time>, <time datetime="2026">2026</time></p></li>
+          <li><h3>Purple Comet</h3><p>4th worldwide · <time datetime="2024">2024</time></p></li>
+          <li><h3>ARML</h3><p>Two-time B division site champion with Team Charlotte</p></li>
+          <li><h3>Non-Trivial Research Foundations Program</h3><p>Participant · <time datetime="2026">2026</time></p></li>
+          <li><h3>USTA NC Hal Southern Junior Sportsmanship Award</h3><p>Recipient · <time datetime="2024">2024</time></p></li>
+          <li><h3>Tennis sponsorships</h3><p>Solinco, Adidas, and Yonex</p></li>
+        </ul>
+      </section>
+
+      <section class="about profile-panel" id="about" aria-labelledby="about-title" data-reveal>
+        <div class="section-heading"><h2 id="about-title">About me</h2></div>
+        <p>I like questions that can be approached from more than one direction. In research, that applying my skill set to issues I care about. In teaching, it means using tech to help students learn how to use logic both within and beyond the classroom.</p>
+        <p>You can find my code on <a href="https://github.com/pigdogcatgo">GitHub</a> and explore my initiative on the <a href="https://proofwritinginitiative.github.io/proofwritinginitiative/">Proofs 4 All course site</a>.</p>
+      </section>
+    </main>
+
+    <div class="shell">
+      <footer class="site-footer">
+        <span>Daniel Dimitrov</span>
+        <a href="#top">Back to top</a>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
